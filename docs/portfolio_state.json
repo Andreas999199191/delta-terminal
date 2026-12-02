@@ -9,7 +9,7 @@
   "Swedbank Robur Access Asien A: Under 200-dagarssnittet": true,
   "Swedbank Robur Access Asien A: Faller mer än 8 % på 5 dagar": false,
   "Swedbank Robur Access Asien A: Volatiliteten 2x normalt": false,
-  "Avanza Global: Under 200-dagarssnittet": true,
+  "Avanza Global: Under 200-dagarssnittet": false,
   "Avanza Global: Faller mer än 8 % på 5 dagar": false,
   "Avanza Global: Volatiliteten 2x normalt": false,
   "SWED A: Under 200-dagarssnittet": false,
