@@ -13,7 +13,7 @@
   "Avanza Global: Faller mer än 8 % på 5 dagar": false,
   "Avanza Global: Volatiliteten 2x normalt": false,
   "SWED A: Under 200-dagarssnittet": false,
-  "SWED A: Faller mer än 8 % på 5 dagar": true,
+  "SWED A: Faller mer än 8 % på 5 dagar": false,
   "SWED A: Volatiliteten 2x normalt": false,
   "SEB A: Under 200-dagarssnittet": true,
   "SEB A: Faller mer än 8 % på 5 dagar": false,
