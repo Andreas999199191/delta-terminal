@@ -15,7 +15,7 @@
   "SWED A: Under 200-dagarssnittet": false,
   "SWED A: Faller mer än 8 % på 5 dagar": false,
   "SWED A: Volatiliteten 2x normalt": false,
-  "SEB A: Under 200-dagarssnittet": true,
+  "SEB A: Under 200-dagarssnittet": false,
   "SEB A: Faller mer än 8 % på 5 dagar": false,
   "SEB A: Volatiliteten 2x normalt": false,
   "NDA SE: Under 200-dagarssnittet": true,
